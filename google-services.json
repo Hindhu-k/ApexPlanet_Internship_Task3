@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "665958497343",
+    "project_id": "myinternshipapp-d74a7",
+    "storage_bucket": "myinternshipapp-d74a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665958497343:android:5fc1c7564969c1e382cc8a",
+        "android_client_info": {
+          "package_name": "com.example.spalshactivity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAujoxswvmeG9okGWJTrpI-BK_FvjDIy-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
